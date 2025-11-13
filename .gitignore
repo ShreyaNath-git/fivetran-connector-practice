@@ -1,0 +1,11 @@
+# Java / Maven
+target/
+*.class
+.settings/
+*.iml
+.idea/
+*.log
+.DS_Store
+
+# local DB / SQLite
+*.db
